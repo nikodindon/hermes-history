@@ -1,0 +1,12 @@
+# Hermes History Analyzer - Requirements
+# Core dependencies (should already be available in Hermes env)
+sqlite3
+json
+pathlib
+dataclasses
+typing
+concurrent.futures
+threading
+argparse
+datetime
+collections

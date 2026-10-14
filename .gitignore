@@ -1,0 +1,34 @@
+# Ignore generated analysis data (contains personal session data)
+session_summaries.json
+global_summary.json
+user_profile.json
+user_profile_report.md
+global_report.md
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local config
+.env
+.env.local
